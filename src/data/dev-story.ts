@@ -26,10 +26,26 @@ export const devStory: DevStory = {
   projects: [
     {
       year: 2026,
+      month: 12,
+      what: "Pack My Bags",
+      about: "Packing lists for holidays and day trips.",
+      tags: ["html", "css", "ts", "vue", "pwa", "cloudflare", "web"],
+      link: "https://pack-my-bags.com/",
+    },
+    {
+      year: 2026,
+      month: 12,
+      what: "Roll My Dice Web",
+      about: "Roll My Dice reborn in the browser.",
+      tags: ["html", "css", "ts", "vue", "pwa", "cloudflare", "web"],
+      link: "https://roll-my-dice.com/",
+    },
+    {
+      year: 2026,
       month: 11,
       what: "Fringe of the Fringe",
       about: "Find the Edinburgh Fringe's outliers.",
-      tags: ["astro", "cloudflare-pages", "web"],
+      tags: ["astro", "cloudflare", "web"],
       link: "https://fringeofthefringe.uk/",
     },
     {
@@ -37,7 +53,7 @@ export const devStory: DevStory = {
       month: 11,
       what: "Randomap Web",
       about: "Randomap reborn as a guessing game.",
-      tags: ["game", "html", "js", "d3", "cloudflare-pages", "web"],
+      tags: ["game", "html", "js", "d3", "cloudflare", "web"],
       link: "https://randomap.wychway.studio/",
     },
     {
@@ -45,7 +61,7 @@ export const devStory: DevStory = {
       month: 6,
       what: "Exhibish",
       about: "Blog for exhibitions and shows.",
-      tags: ["html", "css", "js", "astro", "cloudflare-pages", "sanity-cms", "web"],
+      tags: ["html", "css", "js", "astro", "cloudflare", "sanity-cms", "web"],
       link: null,
     },
     {
