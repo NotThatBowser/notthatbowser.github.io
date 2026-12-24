@@ -26,6 +26,22 @@ export const devStory: DevStory = {
   projects: [
     {
       year: 2026,
+      month: 12,
+      what: "Pack My Bags",
+      about: "Packing lists for holidays and day trips.",
+      tags: ["html", "css", "ts", "vue", "pwa", "cloudflare-workers", "web"],
+      link: "https://pack-my-bags.com/",
+    },
+    {
+      year: 2026,
+      month: 12,
+      what: "Roll My Dice Web",
+      about: "Roll My Dice reborn in the browser.",
+      tags: ["html", "css", "ts", "vue", "pwa", "cloudflare-workers", "web"],
+      link: "https://roll-my-dice.com/",
+    },
+    {
+      year: 2026,
       month: 11,
       what: "Fringe of the Fringe",
       about: "Find the Edinburgh Fringe's outliers.",
